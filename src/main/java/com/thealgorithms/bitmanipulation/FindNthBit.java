@@ -37,8 +37,8 @@ public final class FindNthBit {
      * @throws IllegalArgumentException if the bit position is less than 1
      */
     public static int findNthBit(int num, int n) {
-        if (n < 1) {
-            throw new IllegalArgumentException("Bit position must be greater than or equal to 1.");
+        if (n < 1 || n > 32) {
+            throw new IllegalArgumentException("Bit position must be between 1 and 32.");
         }
         // Shifting the number to the right by (n - 1) positions and checking the last bit
         return (num & (1 << (n - 1))) >> (n - 1);
