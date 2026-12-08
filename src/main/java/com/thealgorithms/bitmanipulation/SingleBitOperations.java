@@ -30,7 +30,7 @@ public final class SingleBitOperations {
      * @return the new number after flipping the specified bit
      */
     public static int flipBit(final int num, final int bit) {
-        return num ^ (1 << bit);
+        return num ^ (1 << bit); // bit is guaranteed 0-31 by caller
     }
 
     /**
@@ -41,7 +41,7 @@ public final class SingleBitOperations {
      * @return the new number after setting the specified bit to 1
      */
     public static int setBit(final int num, final int bit) {
-        return num | (1 << bit);
+        return num | (1 << bit); // bit is guaranteed 0-31 by caller
     }
 
     /**
@@ -52,7 +52,7 @@ public final class SingleBitOperations {
      * @return the new number after clearing the specified bit
      */
     public static int clearBit(final int num, final int bit) {
-        return num & ~(1 << bit);
+        return num & ~(1 << bit); // bit is guaranteed 0-31 by caller
     }
 
     /**
