@@ -33,7 +33,7 @@ public final class ClearLeftmostSetBit {
             pos++;
         }
 
-        int mask = ~(1 << (pos - 1));
+        int mask = ~(1 << (pos - 1)); // pos is guaranteed 1-32 by loop
         return num & mask;
     }
 }
